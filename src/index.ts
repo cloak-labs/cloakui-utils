@@ -1,13 +1,13 @@
-export { getGridLayoutFromColumnWidths } from "./getGridLayoutFromColumnWidths";
-export { containsHtml } from "./containsHtml";
-export { stripHtml } from "./stripHtml";
-export { isAnchorLink } from "./isAnchorLink";
-export { formatDate, FormatDateProps } from "./formatDate";
-export { excludeClassNamesStartingWith } from "./excludeClassNamesStartingWith";
-export { extractClassNamesStartingWith } from "./extractClassNamesStartingWith";
+export { getGridLayoutFromColumnWidths } from "./getGridLayoutFromColumnWidths.js";
+export { containsHtml } from "./containsHtml.js";
+export { stripHtml } from "./stripHtml.js";
+export { isAnchorLink } from "./isAnchorLink.js";
+export { formatDate, FormatDateProps } from "./formatDate.js";
+export { excludeClassNamesStartingWith } from "./excludeClassNamesStartingWith.js";
+export { extractClassNamesStartingWith } from "./extractClassNamesStartingWith.js";
 export {
   splitClassNamesStartingWith,
   type ClassPrefixGroup,
-} from "./splitClassNamesStartingWith";
-export { isObject, isEmptyObject } from "./isObject";
-export { splitClassNamesByGroup } from "./splitClassNamesByGroup";
+} from "./splitClassNamesStartingWith.js";
+export { isObject, isEmptyObject } from "./isObject.js";
+export { splitClassNamesByGroup } from "./splitClassNamesByGroup.js";
