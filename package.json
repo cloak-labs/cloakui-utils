@@ -1,6 +1,6 @@
 {
   "name": "@cloakui/utils",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Shared utilities for all CloakUI component packages.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -41,8 +41,8 @@
   "homepage": "https://github.com/cloak-labs/cloakui-utils#readme",
   "devDependencies": {
     "@types/node": "^18.19.130",
-    "typescript": "7.0.2",
-    "oxfmt": "0.71.0"
+    "oxfmt": "0.71.0",
+    "typescript": "7.0.2"
   },
   "publishConfig": {
     "access": "public"
